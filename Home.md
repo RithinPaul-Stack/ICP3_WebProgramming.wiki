@@ -36,7 +36,10 @@ Here, the name and description and the featured work is being shown.
 
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(279).png)
 
+Here, the final output is being shown.
+
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(280).png)
+
 
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(281).png)
 
