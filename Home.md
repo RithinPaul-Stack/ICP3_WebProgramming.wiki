@@ -1,0 +1,17 @@
+Welcome to the ICP3_WebProgramming wiki!
+
+Here Task 1, which is the creation of the game rock paper scissors is being shown.
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(269).png)
+
+We can see how each section of code performs its job.
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(270).png)
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(271).png)
+
+Here, The final output of the game is being shown
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(272).png)
+
+
