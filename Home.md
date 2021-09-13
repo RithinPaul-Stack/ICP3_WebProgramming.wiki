@@ -8,10 +8,15 @@ We can see how each section of code performs its job.
 
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(270).png)
 
+Here, the java script logic which performs the core operation code is being shown.
+
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(271).png)
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(272).png)
 
 Here, The final output of the game is being shown
 
-![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(272).png)
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(273).png)
+
 
 
