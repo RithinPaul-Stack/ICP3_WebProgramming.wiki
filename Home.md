@@ -22,6 +22,8 @@ Here, The final output of the game is being shown
 
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(275).png)
 
+Here is how, the user inputs are being valuated and winner is being shown.
+
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(276).png)
 
 
