@@ -26,6 +26,10 @@ Here is how, the user inputs are being valuated and winner is being shown.
 
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(276).png)
 
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(277).png)
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(278).png)
+
 
 
 
