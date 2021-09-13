@@ -18,5 +18,14 @@ Here, The final output of the game is being shown
 
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(273).png)
 
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(274).png)
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(275).png)
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(276).png)
+
+
+
+
 
 
