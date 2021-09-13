@@ -26,9 +26,21 @@ Here is how, the user inputs are being valuated and winner is being shown.
 
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(276).png)
 
+Here, 2nd question RWD solution is being shown.
+
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(277).png)
 
 ![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(278).png)
+
+Here, the name and description and the featured work is being shown.
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(279).png)
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(280).png)
+
+![](https://github.com/RithinPaul-Stack/ICP3_WebProgramming/blob/main/images/Screenshot%20(281).png)
+
+
 
 
 
